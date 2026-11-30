@@ -1,23 +1,14 @@
-# TREND RIDER SESSION VERDICT - made 26 Nov 2026 19:12 New York (owner reset of 27 Nov to the new geopolitical-only rules)
+# TREND RIDER SESSION VERDICT - made 30 Nov 2026 16:10 New York (pre-Asia run)
 # Trading day = the New York date of the day that opens 18:00 NY the evening before.
 # Sessions (New York time): ASIA 18:00-03:00, LONDON 03:00-09:30, NY 09:30-18:00
 # TRADE = normal | REDUCE = first trade of a run only | SKIP = no new entries
 # BIAS_ASIA / BIAS_LONDON / BIAS_NY = BUY / SELL / NONE per session (Trend Rider 026W+);
 # BIAS = day bias for 026U / 026V (and for any session without its own word). No new entries against the bias.
-# Background: Fed priced for a Dec HIKE; gold bounced off 15-month low (~3450) to ~3570, capped at 3600. DAX +2.1% Thu
-# on milder-than-feared US tariffs and AI rebound (reversal of the slide). Houthi/Saudi refinery + Hormuz mine strikes lift oil.
-# Fri 27 Nov: Black Friday - US stocks close 13:00 NY, CME early close; thin liquidity into the weekend (Hormuz gap risk).
+# Background: Iran war ongoing - Hormuz mine/tanker claims daily, Houthi strikes on Saudi ports; oil headlines flip. No holiday, no Fed/ECB decision (FOMC 9 Dec).
 
-DATE=2026-11-26
-XAUUSD ASIA=TRADE LONDON=REDUCE NY=SKIP BIAS=SELL BIAS_ASIA=SELL BIAS_LONDON=NONE BIAS_NY=NONE | LDN update: sharp rebound off 3450 low, capped at 3600; hike pricing vs lower yields
-GECEUR ASIA=REDUCE LONDON=REDUCE NY=SKIP BIAS=SELL BIAS_ASIA=SELL BIAS_LONDON=NONE BIAS_NY=NONE | LDN update: futures gap +2% on AI rebound, sell bias reversed; ECB accounts 07:30
-NACUSD ASIA=REDUCE LONDON=REDUCE NY=SKIP BIAS=NONE BIAS_ASIA=NONE BIAS_LONDON=NONE BIAS_NY=NONE | AI rout but sharp rebound off -4% Wed; US cash closed Thanksgiving
-DJCUSD ASIA=REDUCE LONDON=REDUCE NY=SKIP BIAS=NONE BIAS_ASIA=NONE BIAS_LONDON=NONE BIAS_NY=NONE | Dow rising on rotation (above 50k) vs tech rout; US closed Thanksgiving
-USOIL ASIA=REDUCE LONDON=REDUCE NY=SKIP BIAS=NONE BIAS_ASIA=NONE BIAS_LONDON=NONE BIAS_NY=NONE | Hormuz tanker attacks vs supply glut, headlines both ways; holiday-thin
-
-DATE=2026-11-27
-XAUUSD ASIA=TRADE LONDON=TRADE NY=SKIP BIAS=NONE BIAS_ASIA=NONE BIAS_LONDON=NONE BIAS_NY=NONE | No geopolitical or transient event; NY SKIP = US early close 13:00 (Black Friday)
-GECEUR ASIA=TRADE LONDON=TRADE NY=SKIP BIAS=NONE BIAS_ASIA=NONE BIAS_LONDON=NONE BIAS_NY=NONE | No geopolitical or transient event; NY SKIP = US early close 13:00 (Black Friday)
-NACUSD ASIA=TRADE LONDON=TRADE NY=SKIP BIAS=NONE BIAS_ASIA=NONE BIAS_LONDON=NONE BIAS_NY=NONE | No geopolitical or transient event; NY SKIP = US cash early close 13:00
-DJCUSD ASIA=TRADE LONDON=TRADE NY=SKIP BIAS=NONE BIAS_ASIA=NONE BIAS_LONDON=NONE BIAS_NY=NONE | No geopolitical or transient event; NY SKIP = US cash early close 13:00
-USOIL ASIA=REDUCE LONDON=REDUCE NY=SKIP BIAS=NONE BIAS_ASIA=NONE BIAS_LONDON=NONE BIAS_NY=NONE | Live Saudi refinery / Hormuz mine strike headlines flipping; NY SKIP = CME early close
+DATE=2026-12-01
+XAUUSD ASIA=TRADE LONDON=TRADE NY=TRADE BIAS=NONE BIAS_ASIA=NONE BIAS_LONDON=NONE BIAS_NY=NONE | No geopolitical or transient event specific to gold
+GECEUR ASIA=TRADE LONDON=TRADE NY=TRADE BIAS=NONE BIAS_ASIA=NONE BIAS_LONDON=NONE BIAS_NY=NONE | No geopolitical or transient event
+NACUSD ASIA=TRADE LONDON=TRADE NY=TRADE BIAS=NONE BIAS_ASIA=NONE BIAS_LONDON=NONE BIAS_NY=NONE | No geopolitical or transient event
+DJCUSD ASIA=TRADE LONDON=TRADE NY=TRADE BIAS=NONE BIAS_ASIA=NONE BIAS_LONDON=NONE BIAS_NY=NONE | No geopolitical or transient event
+USOIL ASIA=REDUCE LONDON=REDUCE NY=REDUCE BIAS=NONE BIAS_ASIA=NONE BIAS_LONDON=NONE BIAS_NY=NONE | Hormuz mine claims + Houthi Saudi strikes vs glut; oil headlines flipping both ways
