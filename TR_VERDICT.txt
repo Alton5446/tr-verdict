@@ -1,21 +1,14 @@
-# TREND RIDER SESSION VERDICT - made 03 Dec 2026 16:10 New York (pre-Asia run)
+# TREND RIDER SESSION VERDICT - made 06 Dec 2026 16:03 New York (pre-Asia run)
 # Trading day = the New York date of the day that opens 18:00 NY the evening before.
 # Sessions (New York time): ASIA 18:00-03:00, LONDON 03:00-09:30, NY 09:30-18:00
 # TRADE = normal | REDUCE = first trade of a run only | SKIP = no new entries
 # BIAS_ASIA / BIAS_LONDON / BIAS_NY = BUY / SELL / NONE per session (Trend Rider 026W+);
 # BIAS = day bias for 026U / 026V (and for any session without its own word). No new entries against the bias.
-# Background: Hormuz attacks at highest level of the war, more tankers hit 3 Dec, no Iran deal; Friday gap risk. No holiday, no Fed/ECB decision.
+# Background: Weekend Hormuz escalation - Iran says 5-6 tankers hit mines/on fire 6 Dec; Houthi drones at Saudi. No holiday; Fed decides 9 Dec (outside window).
 
-DATE=2026-12-03
+DATE=2026-12-07
 XAUUSD ASIA=TRADE LONDON=TRADE NY=TRADE BIAS=NONE BIAS_ASIA=NONE BIAS_LONDON=NONE BIAS_NY=NONE | No geopolitical or transient event specific to gold
 GECEUR ASIA=TRADE LONDON=TRADE NY=TRADE BIAS=NONE BIAS_ASIA=NONE BIAS_LONDON=NONE BIAS_NY=NONE | No geopolitical or transient event
 NACUSD ASIA=TRADE LONDON=TRADE NY=TRADE BIAS=NONE BIAS_ASIA=NONE BIAS_LONDON=NONE BIAS_NY=NONE | No geopolitical or transient event
 DJCUSD ASIA=TRADE LONDON=TRADE NY=TRADE BIAS=NONE BIAS_ASIA=NONE BIAS_LONDON=NONE BIAS_NY=NONE | No geopolitical or transient event
-USOIL ASIA=REDUCE LONDON=REDUCE NY=REDUCE BIAS=NONE BIAS_ASIA=NONE BIAS_LONDON=NONE BIAS_NY=NONE | Hormuz tanker attacks ongoing (UKMTO LNG hit 2 Dec) but oil gains fading; risk of new headlines
-
-DATE=2026-12-04
-XAUUSD ASIA=TRADE LONDON=TRADE NY=TRADE BIAS=NONE BIAS_ASIA=NONE BIAS_LONDON=NONE BIAS_NY=NONE | No geopolitical or transient event specific to gold
-GECEUR ASIA=TRADE LONDON=TRADE NY=TRADE BIAS=NONE BIAS_ASIA=NONE BIAS_LONDON=NONE BIAS_NY=NONE | No geopolitical or transient event
-NACUSD ASIA=TRADE LONDON=TRADE NY=TRADE BIAS=NONE BIAS_ASIA=NONE BIAS_LONDON=NONE BIAS_NY=NONE | No geopolitical or transient event
-DJCUSD ASIA=TRADE LONDON=TRADE NY=TRADE BIAS=NONE BIAS_ASIA=NONE BIAS_LONDON=NONE BIAS_NY=NONE | No geopolitical or transient event
-USOIL ASIA=SKIP LONDON=SKIP NY=SKIP BIAS=NONE BIAS_ASIA=NONE BIAS_LONDON=NONE BIAS_NY=NONE | Unresolved Hormuz shock into Friday: more tankers hit 3 Dec, no Iran deal; weekend gap risk
+USOIL ASIA=SKIP LONDON=SKIP NY=SKIP BIAS=NONE BIAS_ASIA=NONE BIAS_LONDON=NONE BIAS_NY=NONE | Fresh Hormuz shock over weekend: 5-6 tankers hit mines/on fire 6 Dec; gap and headline risk
