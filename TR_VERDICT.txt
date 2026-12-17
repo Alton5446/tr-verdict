@@ -1,17 +1,10 @@
-# TREND RIDER SESSION VERDICT - made 16 Dec 2026 16:04 New York (pre-Asia run)
+# TREND RIDER SESSION VERDICT - made 17 Dec 2026 16:08 New York (pre-Asia run)
 # Trading day = the New York date of the day that opens 18:00 NY the evening before.
 # Sessions (New York time): ASIA 18:00-03:00, LONDON 03:00-09:30, NY 09:30-18:00
 # TRADE = normal | REDUCE = first trade of a run only | SKIP = no new entries
 # BIAS_ASIA / BIAS_LONDON / BIAS_NY = BUY / SELL / NONE per session (Trend Rider 026W+);
 # BIAS = day bias for 026U / 026V (and for any session without its own word). No new entries against the bias.
-# Background: US-Iran war escalating 16 Dec: tankers hit off Basra and Saudi, one sunk off Djibouti, Iran vows to break US blockade; WTI +3%. ECB 17 Dec 08:15 NY (after EA window).
-
-DATE=2026-12-16
-XAUUSD ASIA=TRADE LONDON=TRADE NY=TRADE BIAS=NONE BIAS_ASIA=NONE BIAS_LONDON=NONE BIAS_NY=NONE | No geopolitical or transient event specific to gold
-GECEUR ASIA=TRADE LONDON=TRADE NY=TRADE BIAS=NONE BIAS_ASIA=NONE BIAS_LONDON=NONE BIAS_NY=NONE | No geopolitical or transient event
-NACUSD ASIA=TRADE LONDON=TRADE NY=TRADE BIAS=NONE BIAS_ASIA=NONE BIAS_LONDON=NONE BIAS_NY=NONE | No geopolitical or transient event
-DJCUSD ASIA=TRADE LONDON=TRADE NY=TRADE BIAS=NONE BIAS_ASIA=NONE BIAS_LONDON=NONE BIAS_NY=NONE | No geopolitical or transient event
-USOIL ASIA=REDUCE LONDON=REDUCE NY=REDUCE BIAS=NONE BIAS_ASIA=NONE BIAS_LONDON=NONE BIAS_NY=NONE | Hormuz tanker hits, Houthi fire on Riyadh ongoing but oil fading them; headline risk
+# Background: US-Iran war: at least 8 tankers hit in 24h (Basra, Fujairah, Hormuz), most in a day since the war began; no serious talks; WTI settled about +4% near 81.5. No US/German holiday 18 Dec.
 
 DATE=2026-12-17
 XAUUSD ASIA=TRADE LONDON=TRADE NY=TRADE BIAS=NONE BIAS_ASIA=NONE BIAS_LONDON=NONE BIAS_NY=NONE | No geopolitical or transient event specific to gold
@@ -19,3 +12,10 @@ GECEUR ASIA=TRADE LONDON=TRADE NY=TRADE BIAS=NONE BIAS_ASIA=NONE BIAS_LONDON=NON
 NACUSD ASIA=TRADE LONDON=TRADE NY=TRADE BIAS=NONE BIAS_ASIA=NONE BIAS_LONDON=NONE BIAS_NY=NONE | No geopolitical or transient event
 DJCUSD ASIA=TRADE LONDON=TRADE NY=TRADE BIAS=NONE BIAS_ASIA=NONE BIAS_LONDON=NONE BIAS_NY=NONE | No geopolitical or transient event
 USOIL ASIA=SKIP LONDON=SKIP NY=SKIP BIAS=NONE BIAS_ASIA=NONE BIAS_LONDON=NONE BIAS_NY=NONE | Live escalation: tankers hit off Basra, one sunk off Djibouti, Iran threat to US ships; WTI +3%
+
+DATE=2026-12-18
+XAUUSD ASIA=TRADE LONDON=TRADE NY=TRADE BIAS=NONE BIAS_ASIA=NONE BIAS_LONDON=NONE BIAS_NY=NONE | No geopolitical or transient event specific to gold
+GECEUR ASIA=TRADE LONDON=TRADE NY=TRADE BIAS=NONE BIAS_ASIA=NONE BIAS_LONDON=NONE BIAS_NY=NONE | No geopolitical or transient event
+NACUSD ASIA=TRADE LONDON=TRADE NY=TRADE BIAS=NONE BIAS_ASIA=NONE BIAS_LONDON=NONE BIAS_NY=NONE | No geopolitical or transient event; chip rally and Micron results are ordinary news
+DJCUSD ASIA=TRADE LONDON=TRADE NY=TRADE BIAS=NONE BIAS_ASIA=NONE BIAS_LONDON=NONE BIAS_NY=NONE | No geopolitical or transient event
+USOIL ASIA=SKIP LONDON=SKIP NY=SKIP BIAS=NONE BIAS_ASIA=NONE BIAS_LONDON=NONE BIAS_NY=NONE | Live shock: 8+ tankers hit in 24h, Hormuz hit Thu, no talks; unresolved into Friday weekend gap
